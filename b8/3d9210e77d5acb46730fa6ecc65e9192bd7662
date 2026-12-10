@@ -1,0 +1,35 @@
+server/modules/assets/services/image-assets.service.ts
+  s_d73ce0d3b201f3::t_94f0031b606df6 4,12-13,21-24,27-45
+  s_d73ce0d3b201f3::t_3b2edcd2a3ea1f 70,72,78-79,82-83,93,95,101,103,105-108,110,114,117-160,165-173,175-207
+  s_d73ce0d3b201f3::t_eef16cadc52df5 46,58,71,73-77,80-81,84-85,94,97,100,102,104,109,111-113,115-116
+server/modules/assets/tests/image-assets.heic.test.ts
+  s_d73ce0d3b201f3::t_03754860daa3a3 17
+  s_d73ce0d3b201f3::t_bd2986a0047fce 1-5,7-16,18-134
+  s_d73ce0d3b201f3::t_81e977938151a5 6
+package-lock.json
+  s_d73ce0d3b201f3::t_03b30a4ccab3b6 50,93,8223-8229,15483-15508,16408,16785-16793
+package.json
+  s_d73ce0d3b201f3::t_d47f034c70fe62 209,249
+server/modules/assets/assets.routes.ts
+  s_d73ce0d3b201f3::t_d27062517c894d 4,6,8,34,37,51,55,61,67-68,72,78
+server/modules/assets/tests/upload.middleware.test.ts
+  s_d73ce0d3b201f3::t_0e57f10370c7a8 11,141
+server/modules/assets/upload.middleware.ts
+  s_d73ce0d3b201f3::t_871f46e547b5de 13-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b83d9210e77d5acb46730fa6ecc65e9192bd7662",
+  "prompts": {},
+  "sessions": {
+    "s_d73ce0d3b201f3": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d9fa17013ffeE4QLLlIymg6LhE",
+        "model": "unknown"
+      },
+      "human_author": "Javidan Sadygov <jav1dan@live.com>"
+    }
+  }
+}
