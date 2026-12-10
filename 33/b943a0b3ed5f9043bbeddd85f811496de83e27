@@ -1,0 +1,24 @@
+server/modules/assets/tests/assets.routes.test.ts
+  s_d73ce0d3b201f3::t_0abb190e9a6474 14-15,18-20,29-31,34-35,88-89,91-93,96,103-104,109,111-114,128,132-152
+  s_d73ce0d3b201f3::t_52f89eaf88049d 1-13,16-17,21-28,32-33,36-87,90,94-95,97-102,105-108,110,115-127,129-131
+  s_d73ce0d3b201f3::t_e1bb1f1bdf495d 153-157
+server/modules/assets/tests/image-assets.heic.test.ts
+  s_d73ce0d3b201f3::t_e4358cf90dd97d 21-22,32-33,38-43
+  s_d73ce0d3b201f3::t_4f794c32d9b640 44-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "33b943a0b3ed5f9043bbeddd85f811496de83e27",
+  "prompts": {},
+  "sessions": {
+    "s_d73ce0d3b201f3": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d9fa17013ffeE4QLLlIymg6LhE",
+        "model": "unknown"
+      },
+      "human_author": "Javidan Sadygov <jav1dan@live.com>"
+    }
+  }
+}
