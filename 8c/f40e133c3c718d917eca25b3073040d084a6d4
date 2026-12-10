@@ -1,0 +1,21 @@
+server/modules/assets/assets.routes.ts
+  s_d73ce0d3b201f3::t_1a55e5dc9d4356 5,56,63,73,80
+server/modules/assets/services/image-assets.service.ts
+  s_d73ce0d3b201f3::t_b77d755a8e19f4 9-22,35,38-40,76,80,90-91,94,143-147,183,202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8cf40e133c3c718d917eca25b3073040d084a6d4",
+  "prompts": {},
+  "sessions": {
+    "s_d73ce0d3b201f3": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d9fa17013ffeE4QLLlIymg6LhE",
+        "model": "unknown"
+      },
+      "human_author": "Javidan Sadygov <jav1dan@live.com>"
+    }
+  }
+}
